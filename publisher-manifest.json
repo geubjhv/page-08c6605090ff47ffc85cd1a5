@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "7fa28eecef155a362b9549da",
+  "owner": "geubjhv",
+  "repo": "page-08c6605090ff47ffc85cd1a5",
+  "title": "山药网",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "08c6605090ff47ffc85cd1a5",
+      "a": "山药网",
+      "b": "2027最新官网",
+      "entity": "山药网",
+      "brand": "山药网",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "2c7f7f8913d4f62228cd6fa62a5c6e6c65a6213ef058b369fa82840ae8604276",
+      "content": {
+        "primary_entity": "山药网",
+        "keyword1": "山药网",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择客户端，再按订阅信息配置。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "从基础版到团队版，按设备数量与流量需求选一款，导入订阅即可开始。",
+          "AI_CLOSING_TITLE": "选好套餐即刻连接",
+          "AI_DESCRIPTION": "，覆盖常见桌面与移动系统，设备数量随套餐变化，基础版支持 3 台、旗舰版支持 5 台、团队版支持 20 台同时在线，订阅周期可按月或按年灵活选择。",
+          "AI_FEATURES_INTRO": "从流量、设备数和订阅周期三个角度，快速找到适合的套餐。",
+          "AI_FEATURES_TITLE": "套餐与设备",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB，适合手机与笔记本轻度使用，支持 3 台设备在线。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月 300GB，IPLC 专线优化游戏与流媒体，支持 5 台设备同时连接。",
+          "AI_FEATURE_TEXT_3": "团队版每月 1000GB，支持 20 台设备并可选定制路由，适合多人协作。",
+          "AI_FEATURE_TITLE_1": "流量分级",
+          "AI_FEATURE_TITLE_2": "专线加速",
+          "AI_FEATURE_TITLE_3": "团队协作",
+          "AI_GUIDE_INTRO": "先确认设备数量和流量需求，再按客户端配置订阅。",
+          "AI_GUIDE_TITLE": "使用流程",
+          "AI_HERO_INTRO": "山药网提供多档海外网络加速套餐，按设备数量与流量需求划分版本，可在桌面端、移动端配置订阅，查看节点与适配说明后即可连接使用。",
+          "AI_HERO_SUBTITLE": "多档套餐匹配设备与流量需求",
+          "AI_HIGHLIGHT_1": "基础版每月 100GB，3 台设备",
+          "AI_HIGHLIGHT_2": "旗舰版 IPLC 专线，5 台设备",
+          "AI_HIGHLIGHT_3": "团队版每月 1000GB，20 台设备",
+          "AI_PLANS_INTRO": "基础版按月 ¥15、按年 ¥150；旗舰版按月 ¥35、按年 ¥350；团队版按月 ¥85、按年 ¥850。按设备数与月流量选择对应版本。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "按同时在线设备数量与每月流量，在基础版、旗舰版、团队版中确定一款。",
+          "AI_STEP_TEXT_2": "查看所选套餐支持的设备类型与客户端文档，确认系统适配情况。",
+          "AI_STEP_TEXT_3": "在对应客户端中导入订阅信息，按文档说明完成配置并连接节点。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "核对适配",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "山药网套餐速览",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 流量，支持 3 台设备，月付 ¥15，年付 ¥150。适合个人日常浏览和轻度视频使用，选择普通线路节点池即可。",
+          "AI_FAQ_ANSWER_2": "旗舰版支持 5 台设备，流量提升到每月 300GB，月付 ¥35。适合一人多设备或两人小家庭使用，全节点流媒体解锁较省心。",
+          "AI_FAQ_ANSWER_3": "可以。套餐按月或按年付，按年付通常对应更低的月均价格，例如基础版按年 ¥150。在套餐对比中确认周期后再购买即可。",
+          "AI_FAQ_ANSWER_4": "按设备系统选择客户端：Windows 和 macOS 使用桌面客户端，iOS 使用 Shadowrocket 或 Stash，Android 使用 Clash for Android 或 sing-box。安装后导入订阅链接即可。",
+          "AI_FAQ_ANSWER_5": "团队版支持 20 台设备同时在线，并提供 VIP 高带宽节点和企业定制路由。适合小团队协作，也方便统一管理多个设备。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "基础版适合哪些用户？",
+          "AI_FAQ_QUESTION_2": "旗舰版能支持多少台设备？",
+          "AI_FAQ_QUESTION_3": "套餐可以按月付费吗？",
+          "AI_FAQ_QUESTION_4": "不同系统怎么选客户端？",
+          "AI_FAQ_QUESTION_5": "团队版适合多设备协作吗？",
+          "AI_FAQ_TITLE": "套餐与设备常见问答"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xn--9kqy4sc0nvc.com",
+    "host": "xn--9kqy4sc0nvc.com"
+  },
+  "file_hashes": {
+    "index.html": "63babd77655f9d6823721b0c56a916c9bc3285806faced56584b505c01d8728e",
+    "sitemap.xml": "947c8456fe31058b6fd95241df87620f47d7a3d2a99f149ab3a679a33f7a50a7",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "edfade00f4def4d065f76b9608c1e96b7ad2d093c3c2dbe3c7e243e5f2aff257",
+    "robots.txt": "5d7d858379cb668f3d049f7873d3183b0f751c3687ca47da838d29da537983e3",
+    "f22de481fa28c2433bbd4506a42f9f82.txt": "06bcae90a69a5878afabb21b68417e7ee76f74c996e896eadbae9bbab4f3d586"
+  },
+  "revision": "d48d243365800c0439a173c9f3eba0e6be5e3480d06c5845a7e5ea9cb742c231"
+}
